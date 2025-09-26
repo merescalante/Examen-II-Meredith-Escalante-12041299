@@ -1,0 +1,110 @@
+body{
+    background-color: beige;
+}
+
+
+
+.title_navbar{
+    color: black;
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+.punto{
+    color: red;
+}
+
+.btn-reserva {
+    display: inline-block;
+    background: #c00;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 28px;
+    margin-top: 10px;
+    border-radius: 50px;
+    font-weight: 600
+   }
+
+.texto_navbar{
+    color: black !important;
+    font-size: 16px !important;
+}
+
+.icono{
+  color:#ce1212;
+
+}
+.podkova{
+  font-family: "Podkova", serif;
+  font-optical-sizing: auto;
+  font-weight: 50;
+  font-style: normal;
+}
+
+.jost{
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:  30px;
+  font-style: normal;
+}
+.background_color_column{
+  margin-top: 50px;
+  background-color: #dddcdc;
+  height: 500px;
+  padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.padding{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.texto_padding{
+    padding-top: 100px;
+}
+
+#footer {
+  background-color: #171a1d;
+  color: #d7d7d7;
+  padding-top: 3rem;
+}
+
+#footer h6 {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: .5px;
+}
+
+#footer p {
+  margin-bottom: .4rem;
+  font-size: .95rem;
+  color: #d7d7d7;
+}
+
+#footer .border-top {
+  border-color: rgba(255, 255, 255, 0.1)
+}
+
+#footer .small {
+  font-size: 0.85rem;
+  color: #a9a9a9;
+}
+
+.espacio{
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.footer_color{
+  background-color: rgb(66, 66, 66);
+}
+
+.texto_blanco{
+  color:white
+}
